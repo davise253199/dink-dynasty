@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080808" />
+  <meta name="description" content="Reserve a free pickleball court time at Dink Dynasty." />
+  <title>Dink Dynasty | Reserve the Court</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Dink Dynasty home">
+      <img src="assets/logo-horizontal.svg" alt="Dink Dynasty" />
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#book">Book</a>
+      <a href="#rules">Rules</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="button button-small" href="#book">Reserve</a>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> Private court. Zero court fee.</div>
+        <h1>Own the rally.<br><em>Reserve the court.</em></h1>
+        <p class="hero-lede">Dink Dynasty is built for simple, no-hassle pickleball. Find an open time, reserve it, show up and play.</p>
+        <div class="hero-actions">
+          <a class="button" href="#book">View open times</a>
+          <a class="text-link" href="#how">How reservations work <span>↘</span></a>
+        </div>
+        <div class="hero-stats" aria-label="Court details">
+          <div><strong data-config="priceLabel">$0</strong><span>court fee</span></div>
+          <div><strong>1</strong><span>private court</span></div>
+          <div><strong>100%</strong><span>reservation based</span></div>
+        </div>
+      </div>
+
+      <div class="court-art" aria-label="Stylized top-down pickleball court illustration">
+        <div class="court-frame">
+          <div class="court-line court-line-v"></div>
+          <div class="court-line court-line-h"></div>
+          <div class="kitchen kitchen-top"></div>
+          <div class="kitchen kitchen-bottom"></div>
+          <div class="net"></div>
+          <div class="ball" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="court-label">DINK<br><strong>DYNASTY</strong></div>
+        </div>
+        <div class="availability-card">
+          <span class="status-dot"></span>
+          <div><small>BOOKING</small><strong>Open by reservation</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="book">
+      <div class="section-shell booking-shell">
+        <div class="booking-intro">
+          <div class="eyebrow"><span></span> Court schedule</div>
+          <h2 data-config="bookingTitle">Reserve the Court</h2>
+          <p data-config="bookingSubtitle">Pick an open time. The court is free — a reservation is all you need.</p>
+
+          <div class="booking-points">
+            <div><span>01</span><p><strong>Choose a time</strong><br>Only currently available slots are shown.</p></div>
+            <div><span>02</span><p><strong>Reserve for free</strong><br>No court charge and no payment step.</p></div>
+            <div><span>03</span><p><strong>Get confirmation</strong><br>Your booking details arrive by email.</p></div>
+          </div>
+
+          <div class="location-pill">
+            <span>⌖</span>
+            <div><small>COURT LOCATION</small><strong data-config="courtLocation">Location provided with reservation</strong></div>
+          </div>
+        </div>
+
+        <div class="scheduler-card">
+          <div class="announcement" id="announcement" hidden></div>
+          <div id="cal-embed" class="cal-embed" aria-live="polite"></div>
+          <p class="booking-fallback">Calendar not loading? <a id="direct-booking-link" href="https://cal.com/dinkdynasty/court" target="_blank" rel="noopener">Open the reservation page directly ↗</a></p>
+
+          <div class="setup-state" id="setup-state" hidden>
+            <img src="assets/crest.svg" alt="" />
+            <small>BOOKING SYSTEM READY</small>
+            <h3>Connect your free calendar</h3>
+            <p>This website is finished. Add your Cal.com booking link in <code>config.js</code> and the live reservation calendar will appear here.</p>
+            <a class="button" href="https://cal.com/signup" target="_blank" rel="noopener">Create free Cal.com account</a>
+            <p class="setup-note">Owner setup instructions are included in <strong>README_SETUP.md</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section section-shell" id="how">
+      <div class="section-heading">
+        <div class="eyebrow"><span></span> Simple by design</div>
+        <h2>From “want to play?”<br>to <em>court reserved.</em></h2>
+      </div>
+      <div class="steps-grid">
+        <article><span>1</span><h3>Check the calendar</h3><p>Open days and times reflect the actual court schedule. If a time isn’t shown, it isn’t bookable.</p></article>
+        <article><span>2</span><h3>Claim your slot</h3><p>Enter your name and email, confirm the reservation, and the time is removed from availability.</p></article>
+        <article><span>3</span><h3>Play</h3><p>Bring your crew and enjoy the court. If plans change, use your confirmation email to cancel so someone else can play.</p></article>
+      </div>
+    </section>
+
+    <section class="rules-section" id="rules">
+      <div class="section-shell rules-shell">
+        <div class="rules-copy">
+          <div class="eyebrow"><span></span> House rules</div>
+          <h2>Keep it simple.<br><em>Keep it respectful.</em></h2>
+          <p>Dink Dynasty is free to use. These basics help keep the court available and enjoyable for everyone.</p>
+        </div>
+        <div class="rules-list">
+          <div><span>01</span><p>Reserve the court before arriving.</p></div>
+          <div><span>02</span><p>If you can’t make it, cancel your reservation promptly.</p></div>
+          <div><span>03</span><p>Wear court-safe athletic shoes and keep food or glass off the playing surface.</p></div>
+          <div><span>04</span><p>Respect the property, equipment and your reserved start/end time.</p></div>
+          <div><span>05</span><p>Leave the court as clean as you found it.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section-shell" id="faq">
+      <div class="section-heading compact">
+        <div class="eyebrow"><span></span> FAQ</div>
+        <h2>Before you <em>dink.</em></h2>
+      </div>
+      <div class="faq-grid">
+        <details open><summary>How much does it cost?</summary><p>Nothing. Court use is free; you just need a confirmed reservation.</p></details>
+        <details><summary>Why do I need to reserve?</summary><p>There is one court. Reservations keep two groups from arriving for the same time and let everyone see when the court is actually available.</p></details>
+        <details><summary>What if I need to cancel?</summary><p>Use the cancellation link in your booking confirmation. The time will become available again for another player.</p></details>
+        <details><summary>Why don’t I see a certain day or time?</summary><p>Only times released by Dink Dynasty appear in the booking calendar. Unlisted times are unavailable or already reserved.</p></details>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="section-shell cta-shell">
+        <img src="assets/crest.svg" alt="" />
+        <div><small>YOUR COURT. YOUR TIME.</small><h2>Ready to play?</h2></div>
+        <a class="button button-light" href="#book">Reserve a slot</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-shell">
+    <div class="footer-brand"><img src="assets/logo-horizontal.svg" alt="Dink Dynasty" /><p>Pickleball by reservation.</p></div>
+    <div class="footer-links"><a href="#book">Book</a><a href="#rules">Rules</a><a href="#faq">FAQ</a><a id="contact-link" href="#" hidden>Contact</a></div>
+    <p class="copyright">© <span id="year"></span> Dink Dynasty</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
