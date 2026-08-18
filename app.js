@@ -20,9 +20,8 @@
     announcement.hidden = false;
   }
 
-  const calLink = String(cfg.calLink || '').trim();
+  const calLink = String(cfg.calLink || 'dinkdynasty/court').trim();
   const configured = calLink && !calLink.includes('YOUR-CAL-USERNAME');
-  const setupState = document.getElementById('setup-state');
   const embed = document.getElementById('cal-embed');
   const directBookingLink = document.getElementById('direct-booking-link');
 
@@ -32,7 +31,6 @@
 
   if (!configured) {
     embed.hidden = true;
-    setupState.hidden = false;
     return;
   }
 
